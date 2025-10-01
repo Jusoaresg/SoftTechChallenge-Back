@@ -1,0 +1,6 @@
+@SoftTechChallenge_Back_HostAddress = http://localhost:5103
+
+GET {{SoftTechChallenge_Back_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
