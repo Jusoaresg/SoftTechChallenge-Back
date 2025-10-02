@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/juliano/projects/SoftTechChallenge-Back/SoftTechChallenge-Back.csproj": {}
+    "/home/juliano/projects/SoftTechChallenge-Back/src/SoftTechChallenge-Back.csproj": {}
   },
   "projects": {
-    "/home/juliano/projects/SoftTechChallenge-Back/SoftTechChallenge-Back.csproj": {
+    "/home/juliano/projects/SoftTechChallenge-Back/src/SoftTechChallenge-Back.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/juliano/projects/SoftTechChallenge-Back/SoftTechChallenge-Back.csproj",
+        "projectUniqueName": "/home/juliano/projects/SoftTechChallenge-Back/src/SoftTechChallenge-Back.csproj",
         "projectName": "SoftTechChallenge-Back",
-        "projectPath": "/home/juliano/projects/SoftTechChallenge-Back/SoftTechChallenge-Back.csproj",
+        "projectPath": "/home/juliano/projects/SoftTechChallenge-Back/src/SoftTechChallenge-Back.csproj",
         "packagesPath": "/home/juliano/.nuget/packages/",
-        "outputPath": "/home/juliano/projects/SoftTechChallenge-Back/obj/",
+        "outputPath": "/home/juliano/projects/SoftTechChallenge-Back/src/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/juliano/.nuget/NuGet/NuGet.Config"
@@ -47,6 +47,10 @@
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[8.0.20, )"
+            },
+            "MongoDB.Driver": {
+              "target": "Package",
+              "version": "[3.5.0, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
